@@ -6,3 +6,9 @@ venv/
 ENV/
 env/
 .env
+
+# PyInstaller
+build/
+dist/
+*.spec
+
